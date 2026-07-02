@@ -2,62 +2,87 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Talentos do Vale – Home</title>
+  <title>Talentos do Vale</title>
+
+  <!-- CSS EXTERNO (agora controla tudo corretamente) -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- CSS interno — apenas o necessário -->
+  <style>
+    #intro-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    #intro-video video {
+      width: 100%;
+      max-width: 1000px;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    #siteFrame {
+      width: 100%;
+      height: 100vh;
+      border: none;
+      display: none;
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="logo">Talentos do Vale</div>
-  <nav>
-    <ul>
-      <li><a href="index.html" target="siteFrame">Home</a></li>
-      <li><a href="sobre.html" target="siteFrame">Sobre</a></li>
-      <li><a href="categorias.html" target="siteFrame">Categorias</a></li>
-      <li><a href="inscricoes.html" target="siteFrame">Inscrições</a></li>
-      <li><a href="regulamento.html" target="siteFrame">Regulamento</a></li>
-      <li><a href="audicoes.html" target="siteFrame">Audições</a></li>
-      <li><a href="patrocinadores.html" target="siteFrame">Patrocinadores</a></li>
-      <li><a href="parceiros.html" target="siteFrame">Parceiros</a></li>
-      <li><a href="resultados.html" target="siteFrame">Resultados</a></li>
-      <li><a href="contato.html" target="siteFrame">Contato</a></li>
-    </ul>
-  </nav>
-</header>
+  <!-- ÁUDIO GLOBAL -->
+  <audio id="bgMusic" loop>
+    <source src="musica/background1.mp3" type="audio/mp3">
+  </audio>
 
-<main>
-  <section class="hero">
-    <h1>Talentos do Vale</h1>
-    <p>O maior festival artístico do Vale do Paraíba.</p>
-    <a href="inscricoes.html" class="btn">Inscreva-se agora</a>
-  </section>
+  <!-- INTRO -->
+  <div id="intro-video">
+    <video autoplay muted id="introVid">
+      <source src="videos/intro-horizontal.mp4" type="video/mp4">
+    </video>
 
-  <section>
-    <h2>Sobre o festival</h2>
-    <p>Iniciativa da KBT Foundation para descobrir, valorizar e promover talentos da região.</p>
-    <a href="sobre.html" class="link">Conheça mais</a>
-  </section>
+    <!-- Botões agora estilizados SOMENTE pelo style.css -->
+    <button id="skipBtn">Pular vídeo</button>
+    <button id="soundBtn">🔊 Som</button>
+  </div>
 
-  <section>
-    <h2>Categorias</h2>
-    <p>Canto, dança, música instrumental, teatro, humor, performance livre, talento em grupo e categoria aberta.</p>
-    <a href="categorias.html" class="link">Ver todas as categorias</a>
-  </section>
+  <!-- SITE -->
+  <iframe id="siteFrame" name="siteFrame" src="index.html"></iframe>
 
-  <section>
-    <h2>Como funciona</h2>
-    <p>Inscrição online, triagem de vídeos, audições presenciais, eliminatórias e grande final.</p>
-    <a href="regulamento.html" class="link">Ver regulamento completo</a>
-  </section>
-</main>
+  <script>
+    const intro = document.getElementById('intro-video');
+    const siteFrame = document.getElementById('siteFrame');
+    const video = document.getElementById('introVid');
+    const bgMusic = document.getElementById('bgMusic');
+    const soundBtn = document.getElementById('soundBtn');
 
-<footer>
-  <p>KBT Foundation – Talentos do Vale</p>
-  <p>Praça da República, 49 – Monte Castelo – São José dos Campos – SP – CEP 12215-320</p>
-  <p>E-mail: contato@kbtfoundation.com.br | talentosdovale.kbt@gmail.com</p>
-  <p>Telefone: (12) 99177-9689</p>
-</footer>
+    bgMusic.volume = 0.6;
+    bgMusic.muted = true;
+
+    function fecharIntro() {
+      intro.style.display = "none";
+      siteFrame.style.display = "block";
+    }
+
+    video.addEventListener('ended', fecharIntro);
+    document.getElementById('skipBtn').addEventListener('click', fecharIntro);
+
+    soundBtn.addEventListener('click', () => {
+      bgMusic.muted = false;
+      bgMusic.play();
+      soundBtn.innerText = "🔇 Silenciar";
+    });
+  </script>
 
 </body>
 </html>
