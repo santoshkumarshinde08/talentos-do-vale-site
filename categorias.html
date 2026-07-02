@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Categorias – Talentos do Vale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Talentos do Vale</div>
+  <nav>
+    <ul>
+      <li><a href="index.html" target="siteFrame">Home</a></li>
+      <li><a href="sobre.html" target="siteFrame">Sobre</a></li>
+      <li><a href="categorias.html" target="siteFrame">Categorias</a></li>
+      <li><a href="inscricoes.html" target="siteFrame">Inscrições</a></li>
+      <li><a href="regulamento.html" target="siteFrame">Regulamento</a></li>
+      <li><a href="audicoes.html" target="siteFrame">Audições</a></li>
+      <li><a href="patrocinadores.html" target="siteFrame">Patrocinadores</a></li>
+      <li><a href="parceiros.html" target="siteFrame">Parceiros</a></li>
+      <li><a href="resultados.html" target="siteFrame">Resultados</a></li>
+      <li><a href="contato.html" target="siteFrame">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section>
+  <h1>Categorias do Festival</h1>
+  <p>O Talentos do Vale celebra todas as formas de arte e expressão.</p>
+</section>
+
+<section>
+  <h2>Canto</h2>
+  <ul>
+    <li>Cantor(a) solo</li>
+    <li>Dupla vocal</li>
+    <li>Banda / grupo musical</li>
+    <li>Rap / freestyle</li>
+    <li>Beatbox</li>
+    <li>DJ / performance musical</li>
+    <li>Canto + instrumento</li>
+    <li>Canto autoral</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Dança</h2>
+  <ul>
+    <li>Dança solo</li>
+    <li>Grupo de dança</li>
+    <li>Dança contemporânea</li>
+    <li>Dança urbana / hip hop</li>
+    <li>Dança de salão</li>
+    <li>Danças culturais / folclóricas</li>
+    <li>Ballet</li>
+    <li>Performance livre</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Música Instrumental</h2>
+  <ul>
+    <li>Instrumentista solo</li>
+    <li>Grupo instrumental</li>
+    <li>Percussão</li>
+    <li>Cordas</li>
+    <li>Teclado / piano</li>
+    <li>Sopros</li>
+    <li>Instrumentos clássicos</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Teatro / Atuação</h2>
+  <ul>
+    <li>Ator / atriz solo</li>
+    <li>Cena em grupo</li>
+    <li>Monólogo</li>
+    <li>Improvisação</li>
+    <li>Dublagem</li>
+    <li>Teatro musical</li>
+    <li>Cena curta</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Humor</h2>
+  <ul>
+    <li>Stand-up</li>
+    <li>Esquete em grupo</li>
+    <li>Imitações</li>
+    <li>Mímica</li>
+    <li>Personagens humorísticos</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Performance Livre</h2>
+  <ul>
+    <li>Mágica</li>
+    <li>Ilusionismo</li>
+    <li>Circo</li>
+    <li>LED / luz</li>
+    <li>Acrobacias</li>
+    <li>Expressão corporal</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Talento em Grupo</h2>
+  <ul>
+    <li>Grupo musical</li>
+    <li>Grupo de dança</li>
+    <li>Cena teatral</li>
+    <li>Performance combinada</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Categoria Aberta</h2>
+  <ul>
+    <li>Artes visuais</li>
+    <li>Arte digital</li>
+    <li>Body art</li>
+    <li>Storytelling</li>
+    <li>Oratória</li>
+    <li>Conteúdo digital</li>
+    <li>Apresentação / MC</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>KBT Foundation – Talentos do Vale</p>
+  <p>Praça da República, 49 – Monte Castelo – São José dos Campos – SP</p>
+  <p>E-mail: contato@kbtfoundation.com.br | talentosdovale.kbt@gmail.com</p>
+  <p>Telefone: (12) 99177-9689</p>
+</footer>
+
+<!-- SCRIPT DO MENU ATIVO -->
+<script>
+  const currentPage = window.location.pathname.split("/").pop();
+  const links = document.querySelectorAll("nav ul li a");
+
+  links.forEach(link => {
+    const linkPage = link.getAttribute("href");
+
+    if (linkPage === currentPage) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

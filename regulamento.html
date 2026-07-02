@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Regulamento – Talentos do Vale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Talentos do Vale</div>
+<nav>
+  <ul>
+    <li><a href="index.html" target="siteFrame">Home</a></li>
+    <li><a href="sobre.html" target="siteFrame">Sobre</a></li>
+    <li><a href="categorias.html" target="siteFrame">Categorias</a></li>
+    <li><a href="inscricoes.html" target="siteFrame">Inscrições</a></li>
+    <li><a href="regulamento.html" target="siteFrame">Regulamento</a></li>
+    <li><a href="audicoes.html" target="siteFrame">Audições</a></li>
+    <li><a href="patrocinadores.html" target="siteFrame">Patrocinadores</a></li>
+    <li><a href="parceiros.html" target="siteFrame">Parceiros</a></li>
+    <li><a href="resultados.html" target="siteFrame">Resultados</a></li>
+    <li><a href="contato.html" target="siteFrame">Contato</a></li>
+  </ul>
+</nav>
+</header>
+
+<main>
+
+<section>
+  <h1>Regulamento Oficial</h1>
+  <p>O Talentos do Vale segue regras claras, transparentes e profissionais para garantir justiça, segurança e organização em todas as etapas.</p>
+</section>
+
+<section>
+  <h2>Estrutura da Competição</h2>
+  <ol>
+    <li>Inscrição online</li>
+    <li>Triagem dos vídeos enviados</li>
+    <li>Audições presenciais obrigatórias</li>
+    <li>Seleção dos 50 participantes</li>
+    <li>Primeira eliminatória (50 → 30)</li>
+    <li>Segunda eliminatória (30 → 15)</li>
+    <li>Terceira eliminatória (15 → 5)</li>
+    <li>Grande Final com 5 finalistas</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Regras de Participação</h2>
+  <ul>
+    <li>Pessoas de qualquer idade podem participar</li>
+    <li>Moradores do Vale do Paraíba e região</li>
+    <li>Solo, duplas ou grupos</li>
+    <li>Qualquer tipo de talento artístico</li>
+    <li>Envio dos vídeos obrigatórios</li>
+    <li>Compromisso de presença física</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Audições Presenciais</h2>
+  <p><strong>As audições são sempre presenciais.</strong> Não existe modalidade online.</p>
+  <ul>
+    <li>Faltas resultam em desclassificação imediata</li>
+    <li>Atrasos podem resultar em perda da vaga</li>
+    <li>Locais e horários são divulgados no site</li>
+    <li>Deslocamento é responsabilidade do participante</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Ética, Conduta e Sensibilidade</h2>
+  <p>É proibido:</p>
+  <ul>
+    <li>Conteúdo violento</li>
+    <li>Discurso de ódio</li>
+    <li>Preconceito de qualquer tipo</li>
+    <li>Nudez explícita</li>
+    <li>Apologia a drogas ou crimes</li>
+    <li>Humilhação ou ataques pessoais</li>
+  </ul>
+  <p>Penalidades incluem advertência, suspensão, expulsão e ações legais.</p>
+</section>
+
+<section>
+  <h2>Termos e Contratos</h2>
+  <ul>
+    <li>Termo de responsabilidade</li>
+    <li>Autorização de uso de imagem</li>
+    <li>Declaração de originalidade</li>
+    <li>Termo de ética e conduta</li>
+    <li>Termo de direitos autorais</li>
+    <li>Contrato de participação</li>
+    <li>Compromisso de presença física</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Critérios de Avaliação</h2>
+  <ul>
+    <li>Técnica</li>
+    <li>Criatividade</li>
+    <li>Originalidade</li>
+    <li>Presença de palco</li>
+    <li>Expressão artística</li>
+    <li>Impacto emocional</li>
+    <li>Domínio da categoria</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Premiação</h2>
+  <ul>
+    <li>1º lugar – Vencedor Oficial</li>
+    <li>2º lugar – Destaque Especial</li>
+    <li>3º lugar – Prêmio Especial</li>
+    <li>Prêmio do Público</li>
+    <li>Certificado de Excelência para 2 finalistas</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>KBT Foundation – Talentos do Vale</p>
+  <p>Praça da República, 49 – Monte Castelo – São José dos Campos – SP</p>
+  <p>E-mail: contato@kbtfoundation.com.br | talentosdovale.kbt@gmail.com</p>
+  <p>Telefone: (12) 99177-9689</p>
+</footer>
+
+<!-- SCRIPT DO MENU ATIVO -->
+<script>
+  const currentPage = window.location.pathname.split("/").pop();
+  const links = document.querySelectorAll("nav ul li a");
+
+  links.forEach(link => {
+    const linkPage = link.getAttribute("href");
+    if (linkPage === currentPage) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

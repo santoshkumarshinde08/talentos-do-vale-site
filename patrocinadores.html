@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Patrocinadores – Talentos do Vale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Talentos do Vale</div>
+  <nav>
+    <ul>
+      <li><a href="index.html" target="siteFrame">Home</a></li>
+      <li><a href="sobre.html" target="siteFrame">Sobre</a></li>
+      <li><a href="categorias.html" target="siteFrame">Categorias</a></li>
+      <li><a href="inscricoes.html" target="siteFrame">Inscrições</a></li>
+      <li><a href="regulamento.html" target="siteFrame">Regulamento</a></li>
+      <li><a href="audicoes.html" target="siteFrame">Audições</a></li>
+      <li><a href="patrocinadores.html" target="siteFrame">Patrocinadores</a></li>
+      <li><a href="parceiros.html" target="siteFrame">Parceiros</a></li>
+      <li><a href="resultados.html" target="siteFrame">Resultados</a></li>
+      <li><a href="contato.html" target="siteFrame">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section>
+  <h1>Patrocinadores e Apoiadores</h1>
+  <p>Apoie o maior festival artístico do Vale do Paraíba. O Talentos do Vale é um projeto oficial da KBT Foundation, dedicado a transformar vidas através da arte, cultura e inclusão.</p>
+</section>
+
+<section>
+  <h2>Por que apoiar o Talentos do Vale?</h2>
+  <ul>
+    <li>Impacto social real na comunidade</li>
+    <li>Visibilidade regional e nacional</li>
+    <li>Responsabilidade cultural</li>
+    <li>Associação com valores positivos</li>
+    <li>Fortalecimento da cultura local</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Modalidades de Patrocínio</h2>
+
+  <h3>Patrocinador Master</h3>
+  <ul>
+    <li>Maior destaque visual</li>
+    <li>Logomarca em todas as peças oficiais</li>
+    <li>Citação em vídeos e eventos</li>
+    <li>Presença no palco</li>
+    <li>Espaço exclusivo no site</li>
+  </ul>
+
+  <h3>Patrocinador Oficial</h3>
+  <ul>
+    <li>Logomarca em materiais principais</li>
+    <li>Destaque no site</li>
+    <li>Menção em redes sociais</li>
+  </ul>
+
+  <h3>Apoiador Cultural</h3>
+  <ul>
+    <li>Logomarca na página de apoiadores</li>
+    <li>Menção em redes sociais</li>
+    <li>Participação institucional</li>
+  </ul>
+
+  <h3>Investidor Social</h3>
+  <ul>
+    <li>Contribuições financeiras</li>
+    <li>Apoio a projetos culturais</li>
+    <li>Participação em relatórios de impacto</li>
+  </ul>
+
+  <h3>Parceiro Institucional</h3>
+  <ul>
+    <li>Escolas, ONGs, empresas públicas e privadas</li>
+    <li>Apoio logístico, estrutural ou operacional</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Como sua marca aparece</h2>
+  <ul>
+    <li>Página oficial de patrocinadores</li>
+    <li>Rodapé do site</li>
+    <li>Banners físicos no evento</li>
+    <li>Telão do palco</li>
+    <li>Vídeos oficiais</li>
+    <li>Redes sociais</li>
+    <li>Certificados</li>
+    <li>Materiais impressos</li>
+    <li>Backdrops de fotos</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Como se tornar patrocinador</h2>
+  <p><strong>E-mail:</strong> contato@kbtfoundation.com.br</p>
+  <p><strong>Telefone:</strong> (12) 99177-9689</p>
+  <p><strong>Endereço:</strong> Praça da República, 49 – Monte Castelo – São José dos Campos – SP</p>
+</section>
+
+</main>
+
+<footer>
+  <p>KBT Foundation – Talentos do Vale</p>
+  <p>Praça da República, 49 – Monte Castelo – São José dos Campos – SP</p>
+  <p>E-mail: contato@kbtfoundation.com.br | talentosdovale.kbt@gmail.com</p>
+  <p>Telefone: (12) 99177-9689</p>
+</footer>
+
+<!-- SCRIPT DO MENU ATIVO -->
+<script>
+  const currentPage = window.location.pathname.split("/").pop();
+  const links = document.querySelectorAll("nav ul li a");
+
+  links.forEach(link => {
+    const linkPage = link.getAttribute("href");
+
+    if (linkPage === currentPage) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

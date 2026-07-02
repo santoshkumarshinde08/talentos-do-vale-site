@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Talentos do Vale</title>
+
+  <!-- CSS EXTERNO (agora controla tudo corretamente) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- CSS interno — apenas o necessário -->
+  <style>
+    #intro-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    #intro-video video {
+      width: 100%;
+      max-width: 1000px;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    #siteFrame {
+      width: 100%;
+      height: 100vh;
+      border: none;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ÁUDIO GLOBAL -->
+  <audio id="bgMusic" loop>
+    <source src="musica/background1.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- INTRO -->
+  <div id="intro-video">
+    <video autoplay muted id="introVid">
+      <source src="videos/intro-horizontal.mp4" type="video/mp4">
+    </video>
+
+    <!-- Botões agora estilizados SOMENTE pelo style.css -->
+    <button id="skipBtn">Pular vídeo</button>
+    <button id="soundBtn">🔊 Som</button>
+  </div>
+
+  <!-- SITE -->
+  <iframe id="siteFrame" name="siteFrame" src="index.html"></iframe>
+
+  <script>
+    const intro = document.getElementById('intro-video');
+    const siteFrame = document.getElementById('siteFrame');
+    const video = document.getElementById('introVid');
+    const bgMusic = document.getElementById('bgMusic');
+    const soundBtn = document.getElementById('soundBtn');
+
+    bgMusic.volume = 0.6;
+    bgMusic.muted = true;
+
+    function fecharIntro() {
+      intro.style.display = "none";
+      siteFrame.style.display = "block";
+    }
+
+    video.addEventListener('ended', fecharIntro);
+    document.getElementById('skipBtn').addEventListener('click', fecharIntro);
+
+    soundBtn.addEventListener('click', () => {
+      bgMusic.muted = false;
+      bgMusic.play();
+      soundBtn.innerText = "🔇 Silenciar";
+    });
+  </script>
+
+</body>
+</html>

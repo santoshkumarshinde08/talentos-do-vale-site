@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Audições Presenciais – Talentos do Vale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Talentos do Vale</div>
+  <nav>
+    <ul>
+      <li><a href="index.html" target="siteFrame">Home</a></li>
+      <li><a href="sobre.html" target="siteFrame">Sobre</a></li>
+      <li><a href="categorias.html" target="siteFrame">Categorias</a></li>
+      <li><a href="inscricoes.html" target="siteFrame">Inscrições</a></li>
+      <li><a href="regulamento.html" target="siteFrame">Regulamento</a></li>
+      <li><a href="audicoes.html" target="siteFrame">Audições</a></li>
+      <li><a href="patrocinadores.html" target="siteFrame">Patrocinadores</a></li>
+      <li><a href="parceiros.html" target="siteFrame">Parceiros</a></li>
+      <li><a href="resultados.html" target="siteFrame">Resultados</a></li>
+      <li><a href="contato.html" target="siteFrame">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section>
+  <h1>Audições Presenciais</h1>
+  <p>As audições do Talentos do Vale são 100% presenciais. Todos os candidatos aprovados na triagem devem comparecer obrigatoriamente.</p>
+</section>
+
+<section>
+  <h2>Obrigatoriedade da Presença Física</h2>
+  <ul>
+    <li>Não existe audição online</li>
+    <li>Faltas resultam em desclassificação imediata</li>
+    <li>Atrasos podem resultar em perda da vaga</li>
+    <li>Grupos devem chegar completos</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Convocação Oficial</h2>
+  <p>Após a triagem dos vídeos, os candidatos recebem convocação por:</p>
+  <ul>
+    <li>E-mail</li>
+    <li>WhatsApp</li>
+    <li>Publicação no site</li>
+  </ul>
+  <p>A convocação inclui data, horário, endereço e instruções específicas.</p>
+</section>
+
+<section>
+  <h2>Locais das Audições</h2>
+  <p>Os locais serão divulgados no site e redes sociais da KBT Foundation.</p>
+  <p><strong>Endereço da Fundação:</strong></p>
+  <p>Praça da República, 49 – Monte Castelo – São José dos Campos – SP</p>
+</section>
+
+<section>
+  <h2>O que levar no dia</h2>
+  <ul>
+    <li>Documento oficial com foto</li>
+    <li>Comprovante de inscrição</li>
+    <li>Comprovante de residência</li>
+    <li>Autorização assinada (menores)</li>
+    <li>Instrumentos (se necessário)</li>
+    <li>Figurino (se necessário)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Regras de Conduta</h2>
+  <p>É proibido:</p>
+  <ul>
+    <li>Desrespeito a outros participantes</li>
+    <li>Linguagem ofensiva</li>
+    <li>Conteúdo violento ou discriminatório</li>
+    <li>Nudez explícita</li>
+    <li>Apologia a drogas ou crimes</li>
+    <li>Humilhação ou ataques pessoais</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Organização e Logística</h2>
+  <ul>
+    <li>Chegar com 30 minutos de antecedência</li>
+    <li>Aguardar na área de espera</li>
+    <li>Não é permitido alterar a ordem de apresentação</li>
+    <li>A equipe pode reorganizar horários conforme necessidade</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Etapas após a Audição</h2>
+  <ol>
+    <li>Avaliação dos jurados</li>
+    <li>Seleção dos 50 participantes</li>
+    <li>Publicicação dos resultados</li>
+    <li>Início das eliminatórias presenciais</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Contato para dúvidas</h2>
+  <p><strong>E-mail:</strong> contato@kbtfoundation.com.br</p>
+  <p><strong>Vídeos:</strong> talentosdovale.kbt@gmail.com</p>
+  <p><strong>Telefone:</strong> (12) 99177-9689</p>
+</section>
+
+</main>
+
+<footer>
+  <p>KBT Foundation – Talentos do Vale</p>
+  <p>Praça da República, 49 – Monte Castelo – São José dos Campos – SP</p>
+  <p>E-mail: contato@kbtfoundation.com.br | talentosdovale.kbt@gmail.com</p>
+  <p>Telefone: (12) 99177-9689</p>
+</footer>
+
+<!-- SCRIPT DO MENU ATIVO -->
+<script>
+  const currentPage = window.location.pathname.split("/").pop();
+  const links = document.querySelectorAll("nav ul li a");
+
+  links.forEach(link => {
+    const linkPage = link.getAttribute("href");
+
+    if (linkPage === currentPage) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

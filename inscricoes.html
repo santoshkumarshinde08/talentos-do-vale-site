@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscrições – Talentos do Vale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Talentos do Vale</div>
+ <nav>
+  <ul>
+    <li><a href="index.html" target="siteFrame">Home</a></li>
+    <li><a href="sobre.html" target="siteFrame">Sobre</a></li>
+    <li><a href="categorias.html" target="siteFrame">Categorias</a></li>
+    <li><a href="inscricoes.html" target="siteFrame" class="active">Inscrições</a></li>
+    <li><a href="regulamento.html" target="siteFrame">Regulamento</a></li>
+    <li><a href="audicoes.html" target="siteFrame">Audições</a></li>
+    <li><a href="patrocinadores.html" target="siteFrame">Patrocinadores</a></li>
+    <li><a href="parceiros.html" target="siteFrame">Parceiros</a></li>
+    <li><a href="resultados.html" target="siteFrame">Resultados</a></li>
+    <li><a href="contato.html" target="siteFrame">Contato</a></li>
+  </ul>
+</nav>
+</header>
+
+<main>
+
+<section>
+  <h1>Inscrições Oficiais</h1>
+  <p>Participe do maior festival artístico do Vale do Paraíba. Preencha o formulário oficial e envie seus vídeos obrigatórios.</p>
+  <a href="#form-inscricao" class="btn">Quero me inscrever</a>
+</section>
+
+<section>
+  <h2>Quem pode participar</h2>
+  <ul>
+    <li>Pessoas de qualquer idade (menores precisam de autorização)</li>
+    <li>Moradores do Vale do Paraíba e região</li>
+    <li>Participação solo, dupla ou grupo</li>
+    <li>Qualquer tipo de talento artístico</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Regras para envio dos vídeos</h2>
+  <ul>
+    <li><strong>Vídeo 1 – Apresentação pessoal (máx. 50 segundos)</strong><br>
+      Fale seu nome, idade, cidade, categoria e uma frase sobre seu talento.</li>
+
+    <li><strong>Vídeo 2 – Demonstração do talento (máx. 55 segundos)</strong><br>
+      Mostre sua performance com boa iluminação e áudio claro.</li>
+
+    <li><strong>Envio dos vídeos:</strong><br>
+      Publique cada vídeo no YouTube como <strong>Não listado</strong> e cole os links no formulário abaixo.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Formulário Oficial de Inscrição</h2>
+
+  <form id="form-inscricao" action="https://formsubmit.co/talentosdovale.kbt@gmail.com" method="POST">
+
+    <!-- CONFIGURAÇÕES DO FORM SUBMIT -->
+    <input type="hidden" name="_subject" value="Nova Inscrição – Talentos do Vale">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+
+    <label>Nome completo:</label>
+    <input type="text" name="nome" required>
+
+    <label>E-mail:</label>
+    <input type="email" name="email" required>
+
+    <label>Telefone:</label>
+    <input type="text" name="telefone" required>
+
+    <label>CPF:</label>
+    <input type="text" name="cpf" required>
+
+    <label>Data de nascimento:</label>
+    <input type="date" name="nascimento" required>
+
+    <label>Endereço completo:</label>
+    <input type="text" name="endereco" required>
+
+    <label>Cidade:</label>
+    <input type="text" name="cidade" required>
+
+    <label>Estado:</label>
+    <input type="text" name="estado" required>
+
+    <label>Categoria de participação:</label>
+    <select name="categoria" required>
+      <option value="">Selecione...</option>
+      <option>Canto</option>
+      <option>Dança</option>
+      <option>Música Instrumental</option>
+      <option>Teatro / Atuação</option>
+      <option>Humor</option>
+      <option>Performance Livre</option>
+      <option>Talento em Grupo</option>
+      <option>Categoria Aberta</option>
+    </select>
+
+    <label>Descreva seu talento:</label>
+    <textarea name="descricao" required></textarea>
+
+    <label>Link do vídeo de apresentação (50s):</label>
+    <input type="url" name="video_apresentacao" required>
+
+    <label>Link do vídeo do talento (55s):</label>
+    <input type="url" name="video_talento" required>
+
+    <label>Como você enxerga a importância da arte na formação cultural das pessoas e na expressão da identidade de uma comunidade?</label>
+    <textarea name="resposta_cultural" maxlength="1000" required></textarea>
+
+    <label>
+      <input type="checkbox" name="regulamento" value="Aceito" required>
+      Aceito o regulamento oficial
+    </label><br><br>
+
+    <label>
+      <input type="checkbox" name="imagem" value="Autorizo" required>
+      Autorizo o uso de imagem
+    </label><br><br>
+
+    <label>
+      <input type="checkbox" name="presenca" value="Confirmo" required>
+      Confirmo presença nas audições presenciais
+    </label><br><br>
+
+    <button class="btn">Enviar inscrição</button>
+
+  </form>
+
+</section>
+
+<section>
+  <h2>Contato para dúvidas</h2>
+  <p><strong>E-mail:</strong> contato@kbtfoundation.com.br</p>
+  <p><strong>Vídeos:</strong> talentosdovale.kbt@gmail.com</p>
+  <p><strong>Telefone:</strong> (12) 99177-9689</p>
+</section>
+
+</main>
+
+<footer>
+  <p>KBT Foundation</p>
+</footer>
+
+</body>
+</html>
