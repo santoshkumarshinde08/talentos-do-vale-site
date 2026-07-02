@@ -4,10 +4,8 @@
   <meta charset="UTF-8">
   <title>Talentos do Vale</title>
 
-  <!-- CSS EXTERNO (agora controla tudo corretamente) -->
   <link rel="stylesheet" href="style.css">
 
-  <!-- CSS interno — apenas o necessário -->
   <style>
     #intro-video {
       position: fixed;
@@ -34,30 +32,28 @@
       height: 100vh;
       border: none;
       display: none;
+      position: relative;
+      z-index: 1;
     }
   </style>
 </head>
 
 <body>
 
-  <!-- ÁUDIO GLOBAL -->
   <audio id="bgMusic" loop>
     <source src="musica/background1.mp3" type="audio/mp3">
   </audio>
 
-  <!-- INTRO -->
   <div id="intro-video">
     <video autoplay muted id="introVid">
       <source src="videos/intro-horizontal.mp4" type="video/mp4">
     </video>
 
-    <!-- Botões agora estilizados SOMENTE pelo style.css -->
     <button id="skipBtn">Pular vídeo</button>
     <button id="soundBtn">🔊 Som</button>
   </div>
 
-  <!-- SITE -->
-  <iframe id="siteFrame" name="siteFrame" src="index.html"></iframe>
+  <iframe id="siteFrame" name="siteFrame" src="home.html"></iframe>
 
   <script>
     const intro = document.getElementById('intro-video');
@@ -71,7 +67,7 @@
 
     function fecharIntro() {
       intro.style.display = "none";
-      siteFrame.style.display = "block";
+      siteFrame.style.display = "flex";
     }
 
     video.addEventListener('ended', fecharIntro);
